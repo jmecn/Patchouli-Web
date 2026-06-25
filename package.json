@@ -1,0 +1,42 @@
+{
+  "name": "patchouli-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "fumadocs-mdx && next dev",
+    "build": "fumadocs-mdx && next build && node scripts/generate-legacy-html-redirects.mjs",
+    "lint": "eslint . --max-warnings 0"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "dependencies": {
+    "@giscus/react": "^3.1.0",
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.6.1",
+    "emi-recipe-renderer": "^0.6.4",
+    "fumadocs-core": "^16.10.5",
+    "fumadocs-mdx": "^15.0.12",
+    "fumadocs-ui": "^16.10.5",
+    "fuse.js": "^7.1.0",
+    "next": "16.2.9",
+    "next-themes": "^0.4.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.0",
+    "@types/mdx": "^2.0.13",
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.175.0",
+    "eslint": "^9.17.0",
+    "eslint-config-next": "16.2.9",
+    "tailwindcss": "^4.2.0",
+    "typescript": "^5.7.3"
+  }
+}

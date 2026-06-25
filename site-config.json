@@ -1,0 +1,17 @@
+{
+  "basePath": "/modern/field-guide",
+  "recipeBookBase": "/modern/recipe-book",
+  "defaultLocale": "en_us",
+  "brand": {
+    "name": "TFG Field Guide",
+    "description": "TerraFirmaGreg Modern field guide"
+  },
+  "giscus": {
+    "mapping": "pathname",
+    "repo": "TerraFirmaGreg-Team/Modpack-Modern",
+    "repoId": "R_kgDOH_FIbA",
+    "category": "General",
+    "categoryId": "DIC_kwDOH_FIbM4CbMDm"
+  },
+  "legacyHtmlRedirects": true
+}

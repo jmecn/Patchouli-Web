@@ -1,0 +1,14 @@
+# dependencies / Next.js build
+node_modules/
+.next/
+out/
+.content/
+*.tsbuildinfo
+.env*.local
+
+# fumadocs-mdx generated
+.source/
+
+# content and public assets (populated by export CI before build)
+content/
+public/*/
