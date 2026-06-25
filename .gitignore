@@ -10,5 +10,5 @@ out/
 .source/
 
 # content and public assets (populated by export CI before build)
-content/
-public/*/
+/content/
+/public/*/
